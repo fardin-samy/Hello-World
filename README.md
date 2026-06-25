@@ -376,7 +376,7 @@ Verify:
 GitHub Repository:
 
 ```text
-ADD_GITHUB_REPOSITORY_URL_HERE
+https://github.com/fardin-samy/Hello-World/
 ```
 
 Live Deployment URL:
